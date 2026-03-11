@@ -1,0 +1,225 @@
+.c-heading {
+    margin: 0 0 32px;
+    font-size: 32px;
+    line-height: 1.4;
+    font-weight: 700;
+}
+
+.c-heading--center {
+    text-align: center;
+}
+
+.c-button {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 260px;
+    padding: 16px 36px;
+    border-radius: 999px;
+    text-decoration: none;
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+.c-button__text {
+    position: relative;
+    z-index: 2;
+    display: inline-block;
+}
+
+.c-button--gold {
+    border: 1px solid #b97f1f;
+    background: linear-gradient(180deg, #fff4c9 0%, #f7d977 18%, #e2b84e 45%, #c9902a 72%, #b77818 100%);
+    color: #7a3d00;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.45);
+    box-shadow:
+        0 4px 0 #9a6514,
+        0 8px 18px rgba(80, 42, 0, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.7),
+        inset 0 -2px 4px rgba(120, 65, 0, 0.18);
+}
+
+.c-button--gold:hover {
+    transform: translateY(-2px) scale(1.03);
+    filter: brightness(1.04);
+}
+
+.c-button--gold:active {
+    transform: translateY(2px) scale(0.98);
+}
+
+.c-button--shine::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -32%;
+    width: 20%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            rgba(255, 255, 255, 0) 0%,
+            rgba(255, 255, 255, 0.18) 20%,
+            rgba(255, 255, 255, 0.65) 50%,
+            rgba(255, 255, 255, 0.18) 80%,
+            rgba(255, 255, 255, 0) 100%);
+    transform: skewX(-25deg);
+    animation: c-button-shine 2.8s infinite;
+}
+
+.c-button--shine .c-button__text {
+    animation: c-button-purupuru 2.4s infinite;
+}
+
+.c-card {
+    padding: 24px;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.c-card__title {
+    margin: 0 0 12px;
+    font-size: 22px;
+    line-height: 1.4;
+}
+
+.c-card__text {
+    margin: 0;
+}
+
+.c-review {
+    padding: 24px;
+    border-radius: 16px;
+    background: #fffaf0;
+    border: 1px solid #ead8aa;
+}
+
+.c-review__title {
+    margin: 0 0 10px;
+    font-size: 20px;
+}
+
+.c-review__text {
+    margin: 0 0 10px;
+}
+
+.c-review__meta {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.c-offer-box {
+    padding: 32px 24px;
+    border-radius: 20px;
+    background: linear-gradient(180deg, #fffdf5 0%, #fff6dd 100%);
+    border: 1px solid #ead8aa;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(122, 61, 0, 0.08);
+}
+
+.c-offer-box__title {
+    margin: 0 0 12px;
+    font-size: 28px;
+}
+
+.c-offer-box__price {
+    margin: 0 0 24px;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.c-offer-box__price span {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.c-check-list__item {
+    position: relative;
+    padding-left: 28px;
+    list-style: none;
+}
+
+.c-check-list__item::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: #b77818;
+    font-weight: 700;
+}
+
+@keyframes c-button-purupuru {
+    0% {
+        transform: translateX(0) rotate(0);
+    }
+
+    4% {
+        transform: translateX(-1px) rotate(-1deg);
+    }
+
+    8% {
+        transform: translateX(1px) rotate(1deg);
+    }
+
+    12% {
+        transform: translateX(-1px) rotate(-1deg);
+    }
+
+    16% {
+        transform: translateX(1px) rotate(1deg);
+    }
+
+    20% {
+        transform: translateX(0) rotate(0);
+    }
+
+    100% {
+        transform: translateX(0) rotate(0);
+    }
+}
+
+@keyframes c-button-shine {
+    0% {
+        left: -32%;
+    }
+
+    22% {
+        left: 118%;
+    }
+
+    100% {
+        left: 118%;
+    }
+}
+
+@media (max-width: 767px) {
+    .c-heading {
+        margin-bottom: 24px;
+        font-size: 26px;
+    }
+
+    .c-button {
+        min-width: 100%;
+        padding: 15px 24px;
+    }
+
+    .c-button--gold {
+        font-size: 18px;
+    }
+
+    .c-offer-box__title {
+        font-size: 24px;
+    }
+
+    .c-offer-box__price {
+        font-size: 18px;
+    }
+
+    .c-offer-box__price span {
+        font-size: 30px;
+    }
+}

@@ -1,0 +1,23 @@
+:root {
+    --content-width: 1100px;
+    --content-width-narrow: 840px;
+    --section-padding: 72px;
+    --section-padding-sp: 48px;
+}
+
+.l-container {
+    width: min(100% - 32px, var(--content-width));
+    margin-inline: auto;
+}
+
+.l-container--narrow {
+    width: min(100% - 32px, var(--content-width-narrow));
+}
+
+@media (max-width: 767px) {
+
+    .l-container,
+    .l-container--narrow {
+        width: min(100% - 24px, 100%);
+    }
+}

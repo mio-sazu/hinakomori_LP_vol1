@@ -1,0 +1,205 @@
+.p-lp-hero,
+.p-lp-problem,
+.p-lp-benefit,
+.p-lp-voice,
+.p-lp-faq,
+.p-lp-offer,
+.p-lp-footer {
+    padding: var(--section-padding) 0;
+}
+
+.p-lp-hero {
+    background: linear-gradient(180deg, #2b0d0d 0%, #4a1818 100%);
+    color: #fff;
+}
+
+.p-lp-hero__inner {
+    text-align: center;
+}
+
+.p-lp-hero__catch {
+    margin: 0 0 12px;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+}
+
+.p-lp-hero__title {
+    margin: 0 0 16px;
+    font-size: 48px;
+    line-height: 1.25;
+}
+
+.p-lp-hero__lead {
+    margin: 0 auto 32px;
+    max-width: 720px;
+    font-size: 18px;
+}
+
+.p-lp-cta {
+    text-align: center;
+}
+
+.p-lp-cta__top {
+    margin: 0 0 12px;
+    color: #fff7d8;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.6;
+    letter-spacing: 0.04em;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.p-lp-cta__bottom {
+    margin: 12px 0 0;
+    color: #f8edd0;
+    font-size: 12px;
+    line-height: 1.6;
+    letter-spacing: 0.03em;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+.p-lp-problem {
+    background: #fff8f4;
+}
+
+.p-lp-problem__list {
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 14px;
+}
+
+.p-lp-problem__item {
+    padding: 18px 20px;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.05);
+}
+
+.p-lp-benefit {
+    background: #fff;
+}
+
+.p-lp-benefit__cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.p-lp-voice {
+    background: #fffaf0;
+}
+
+.p-lp-voice__list {
+    display: grid;
+    gap: 20px;
+}
+
+.p-lp-faq {
+    background: #fff;
+}
+
+.p-lp-faq__list {
+    display: grid;
+    gap: 16px;
+}
+
+.p-lp-faq__item {
+    border: 1px solid #ead8aa;
+    border-radius: 14px;
+    overflow: hidden;
+    background: #fffdf7;
+}
+
+.p-lp-faq__question {
+    width: 100%;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 18px 20px;
+    border: 0;
+    background: transparent;
+    text-align: left;
+    cursor: pointer;
+    font: inherit;
+}
+
+.p-lp-faq__question-text {
+    flex: 1;
+}
+
+.p-lp-faq__label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #b77818;
+    color: #fff;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.p-lp-faq__label--answer {
+    background: #7a3d00;
+}
+
+.p-lp-faq__answer {
+    display: none;
+    padding: 0 20px 20px;
+}
+
+.p-lp-faq__item.is-open .p-lp-faq__answer {
+    display: block;
+}
+
+.p-lp-faq__answer-inner {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+}
+
+.p-lp-offer {
+    background: #fff8f0;
+}
+
+.p-lp-footer {
+    padding-top: 32px;
+    padding-bottom: 32px;
+    background: #2b0d0d;
+    color: #fff;
+}
+
+.p-lp-footer__text {
+    margin: 0;
+    text-align: center;
+    font-size: 13px;
+}
+
+@media (max-width: 767px) {
+
+    .p-lp-hero,
+    .p-lp-problem,
+    .p-lp-benefit,
+    .p-lp-voice,
+    .p-lp-faq,
+    .p-lp-offer,
+    .p-lp-footer {
+        padding: var(--section-padding-sp) 0;
+    }
+
+    .p-lp-hero__title {
+        font-size: 34px;
+    }
+
+    .p-lp-hero__lead {
+        font-size: 16px;
+        margin-bottom: 24px;
+    }
+
+    .p-lp-benefit__cards {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+}
